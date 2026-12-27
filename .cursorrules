@@ -1,0 +1,9 @@
+# CLOUDOPS — Docker, CI/CD & Cloudflare Workers Rules
+# © 2026 Gussform
+
+- Use multi-stage Dockerfiles with non-root USER and .dockerignore.
+- Pin GitHub Actions to commit SHAs with minimal permissions.
+- Never store secrets in wrangler.toml, Dockerfile ENV, or tfvars.
+- Use expand-and-contract DB migrations and automated post-deploy smoke checks.
+
+# See UPGRADE-TO-PRO.md for all 5 SKILL.md playbooks, CLAUDE.md, Antigravity rules & MCP configs.
